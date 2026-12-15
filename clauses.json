@@ -1,0 +1,37 @@
+[
+  {
+    "id": "01",
+    "title": "Project fee",
+    "kind": "Amount",
+    "before": "The studio will receive a fixed fee of $15,000 for the complete print edition.",
+    "after": "The studio will receive a fixed fee of $18,500 for the complete print edition."
+  },
+  {
+    "id": "02",
+    "title": "Payment window",
+    "kind": "Timing",
+    "before": "The publisher must pay each invoice within 30 calendar days of receipt.",
+    "after": "The publisher must pay each invoice within 15 business days of receipt."
+  },
+  {
+    "id": "03",
+    "title": "Archive rights",
+    "kind": "Permission",
+    "before": "The studio may retain a copy of the final artwork in its public portfolio.",
+    "after": "The studio may not retain a copy of the final artwork in its public portfolio."
+  },
+  {
+    "id": "04",
+    "title": "Delivery date",
+    "kind": "Timing",
+    "before": "The studio must send the press files to the printer by March 12, 2027.",
+    "after": "The studio must send the press files to the printer by April 9, 2027."
+  },
+  {
+    "id": "05",
+    "title": "Proof allowance",
+    "kind": "Amount",
+    "before": "The fixed fee covers 3 rounds of color proofs for the first edition.",
+    "after": "The fixed fee covers 2 rounds of color proofs for the first edition."
+  }
+]

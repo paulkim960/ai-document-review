@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Check a local model’s quotes against five changes in a fictional print agreement. Inspect both drafts and export the review.">
+  <title>AI Document Review · Print edition agreement</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+  <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="next" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="flag-icon" viewBox="0 0 24 24"><path d="M5 21V4c4-5 10 4 15 0v11c-5 4-11-5-15 0"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <div class="brand">
+        <svg width="33" height="33" viewBox="0 0 34 34" aria-hidden="true">
+          <path fill="#a7a1fa" d="M1 7h8v21h13v4H1z"/>
+          <path fill="white" d="M6 2h17l6 6v19H6z"/>
+          <path fill="#a7a1fa" d="M22 2v7h7z"/>
+          <path fill="none" stroke="#33278a" stroke-width="2.7" d="m11 15 5 5 9-9"/>
+        </svg>
+        AI Document Review
+      </div>
+      <span class="example">Fictional sample</span>
+      <nav aria-label="Project">
+        <button id="reset"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v6h6M4 10a8 8 0 1 1 2 8"/></svg>Reset</button>
+        <a href="https://github.com/paulkim960/ai-document-review">GitHub<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 18 6M7 6h11v11"/></svg></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div id="loading" role="status">Loading the two drafts…</div>
+    <noscript>Enable JavaScript to compare the drafts.</noscript>
+    <div id="workspace" hidden>
+      <div class="intro">
+        <div>
+          <h1>Print edition agreement</h1>
+          <p>Compare both drafts, verify the model’s quotes and flag anything that needs a second look.</p>
+        </div>
+        <div class="progress-box">
+          <div>
+            <div class="progress-text" id="counter" aria-live="polite"></div>
+            <div id="meter" aria-hidden="true"></div>
+          </div>
+          <button class="export" id="export" disabled title="Review all five changes to export">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>
+            Export JSON
+          </button>
+        </div>
+      </div>
+      <div class="columns">
+        <section aria-label="Compare clauses" class="compare">
+          <div id="filters" role="group" aria-label="Filter changes"></div>
+          <div class="paper">
+            <div class="paper-head" aria-hidden="true">
+              <span><b>V1</b>Original draft</span>
+              <span><b>V2</b>Revised draft</span>
+            </div>
+            <div id="lines"></div>
+          </div>
+        </section>
+        <aside aria-label="Review current clause" id="panel">
+          <div class="rail-top">
+            <h2>Evidence review</h2>
+            <div class="pager">
+              <button id="previous" aria-label="Previous change"><svg class="icon reverse" aria-hidden="true"><use href="#next"/></svg></button>
+              <span id="position"></span>
+              <button id="forward" aria-label="Next change"><svg class="icon" aria-hidden="true"><use href="#next"/></svg></button>
+            </div>
+          </div>
+          <div class="rail-body">
+            <div id="inspection" aria-live="polite"></div>
+            <div class="actions">
+              <button id="accept" class="primary"><svg class="icon" aria-hidden="true"><use href="#check"/></svg>Mark checked</button>
+              <button id="flag"><svg class="icon" aria-hidden="true"><use href="#flag-icon"/></svg>Flag for follow-up</button>
+            </div>
+            <p id="explain"></p>
+          </div>
+          <div class="experiment">
+            <div class="experiment-title">Error test</div>
+            <p>Swap the model’s fee quote for an invented figure and see whether it passes.</p>
+            <button id="test-error" aria-pressed="false">Try a wrong amount</button>
+          </div>
+        </aside>
+      </div>
+      <footer>
+        <span id="source"></span>
+        <span>Decisions stay in this tab until you reset or reload.</span>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>

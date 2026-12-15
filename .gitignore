@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.gguf
+rerun.json
+.DS_Store

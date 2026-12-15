@@ -1,0 +1,29 @@
+{
+  "model": "Qwen2.5-0.5B-Instruct Q4_K_M",
+  "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+  "llama_cpp_python": "0.3.38",
+  "input_sha256": "c2eec709cff5b110645e62708a8b8c639a575209391b83f61385618480fbd8b8",
+  "prompt": "Compare the old and new clause. Copy the phrase that changed from the NEW clause.\nQuote exactly, including units, currency, dates or negation. Return only the new phrase.\nExample: Old: Deliver in 8 days. New: Deliver in 6 weeks. Answer: 6 weeks",
+  "predictions": [
+    {
+      "id": "01",
+      "quote": "$18,500"
+    },
+    {
+      "id": "02",
+      "quote": "15 business days"
+    },
+    {
+      "id": "03",
+      "quote": "The studio may not retain a copy of the final artwork in its public portfolio."
+    },
+    {
+      "id": "04",
+      "quote": "April 9, 2027"
+    },
+    {
+      "id": "05",
+      "quote": "2 rounds of color proofs for the first edition."
+    }
+  ]
+}
